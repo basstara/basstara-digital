@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AI Product Scan</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.15rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 0.96rem;
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--accent);
+      border: 1px solid #bfdbfe;
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">100% On-Device POS &amp; Visual AI</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Application:</strong> AI Product Scan<br />
+      <strong>Developer:</strong>Basstara Digital<br />
+      <strong>Effective Date:</strong> December 1, 2026
+    </p>
+
+    <p>
+      Basstara Digital built the <strong>AI Product Scan</strong> mobile application as a commercial,
+      offline-first Point of Sale (POS) and visual product scanning tool. This Privacy Policy explains how
+      information is handled when you use the application.
+    </p>
+
+    <h2>1. On-Device Data Processing &amp; Local Storage</h2>
+    <p>
+      Your business data stays on your device. All store profiles, product catalogs, product photos, visual AI
+      embeddings, sales transactions, reports, and scan history are processed and stored locally using your
+      device's internal storage and local database.
+    </p>
+    <ul>
+      <li>We do not operate cloud servers that collect, sync, or store your store or sales data.</li>
+      <li>We do not sell, rent, or trade your business or personal information to third parties.</li>
+      <li>Manual backup files (<code>.json</code>) and exported receipts/reports (PDF, PNG, CSV) are saved only to locations you explicitly choose on your device.</li>
+    </ul>
+
+    <h2>2. Device Permissions</h2>
+    <p>The application requests only the permissions strictly required for its core features:</p>
+    <ul>
+      <li><strong>Camera:</strong> Used solely for real-time visual product recognition, barcode scanning, and capturing product photos. Camera frames are processed locally on your device and are never uploaded to our servers.</li>
+      <li><strong>Bluetooth (Paired Devices):</strong> Used solely to connect and print receipts to paired 58mm/80mm thermal printers. Location permissions are not requested for Bluetooth printing.</li>
+      <li><strong>Internet &amp; Network State:</strong> Used solely to load advertisements (on the free tier), process consent dialogs, and verify Google Play in-app purchases or subscriptions.</li>
+    </ul>
+
+    <h2>3. Third-Party Services (Advertising &amp; Billing)</h2>
+    <p>
+      To support the free version of the application and provide optional Pro upgrades, we integrate trusted
+      third-party services provided by Google:
+    </p>
+    <ul>
+      <li>
+        <strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Displays advertisements on the free tier
+        and manages user privacy consent where required (such as EEA/UK). Google may collect device identifiers
+        (such as the Advertising ID), diagnostic data, and ad interaction metrics in accordance with its own policies.
+        Pro users do not see advertisements.
+      </li>
+      <li>
+        <strong>Google Play Billing:</strong> Processes optional Pro subscriptions and lifetime unlocks securely
+        through Google Play. We do not receive or store your credit card, bank account, or payment credentials.
+      </li>
+    </ul>
+    <p>
+      For details on how Google handles data, please review the
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      and
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Apps</a>.
+    </p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because all business records are stored exclusively on your device, you have full control over your data at
+      all times. You can delete individual products inside the app, restore/overwrite data via Backup &amp; Restore,
+      or permanently remove all local data by clearing the app's storage in your Android settings or uninstalling
+      the application.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      AI Product Scan is a business and retail management tool intended for general audiences and store operators.
+      We do not knowingly collect personally identifiable information from children under the age of 13.
+    </p>
+
+    <h2>6. AI Model Attribution</h2>
+    <p>
+      Visual product matching in this application is built with <strong>DINOv3</strong> by Meta Platforms, Inc.,
+      subject to the
+      <a href="https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md" target="_blank" rel="noopener noreferrer">DINOv3 License</a>.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time to reflect app improvements or regulatory requirements.
+      Any updates will be posted on this page with a revised effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions or requests regarding this Privacy Policy, please contact us at:<br />
+      <strong>Basstara Digital</strong><br />
+      Email: <a href="info.basstaradigital@gmail.com">info.basstaradigital@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 PT Basstara Digital Indonesia. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
